@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional video editing services - Transform your raw footage into stunning content">
+    <title>VideoCraft Pro - Professional Video Editing Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#home">VideoCraft Pro</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact" class="cta-button">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <h1>Professional Video Editing That Elevates Your Brand</h1>
+                <p class="hero-subtitle">Send us your raw footage – we'll turn it into cinematic magic</p>
+                
+                <div class="hero-buttons">
+                    <a href="#contact-form" class="primary-button" data-aos="fade-up" data-aos-delay="100">
+                        <i class="fas fa-envelope"></i> Get a Free Quote
+                    </a>
+                    <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20your%20video%20editing%20services" 
+                       class="whatsapp-button" 
+                       target="_blank"
+                       data-aos="fade-up" 
+                       data-aos-delay="200">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Us Now
+                    </a>
+                    <a href="https://calendly.com/your-link" 
+                       class="secondary-button" 
+                       target="_blank"
+                       data-aos="fade-up" 
+                       data-aos-delay="300">
+                        <i class="fas fa-calendar"></i> Schedule a Meeting
+                    </a>
+                </div>
+
+                <div class="hero-form" data-aos="fade-up" data-aos-delay="400">
+                    <form id="contact-form" class="quick-contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required placeholder="Your Name">
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required placeholder="Your Email">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <select id="video-type" name="video-type" required>
+                                    <option value="">Select Video Type</option>
+                                    <option value="wedding">Wedding Video</option>
+                                    <option value="youtube">YouTube Content</option>
+                                    <option value="social">Social Media</option>
+                                    <option value="commercial">Commercial</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" required placeholder="Tell us about your project"></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            <i class="fas fa-paper-plane"></i> Send Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20your%20video%20editing%20services" 
+       class="whatsapp-float" 
+       target="_blank"
+       data-aos="fade-up" 
+       data-aos-delay="500">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-film"></i>
+                    <h3>Wedding Videos</h3>
+                    <p>Capture your special moments with our professional wedding video editing services.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-youtube"></i>
+                    <h3>YouTube Content</h3>
+                    <p>Engaging edits for your YouTube channel with custom intros and outros.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Social Media Reels</h3>
+                    <p>Eye-catching edits for Instagram, TikTok, and other social media platforms.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Promotional Videos</h3>
+                    <p>Professional promotional content that showcases your brand effectively.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h2 class="section-title">About Us</h2>
+                    <p>We are a team of passionate video editors and creative professionals dedicated to bringing your vision to life. With years of experience in the industry, we understand what it takes to create compelling content that resonates with your audience.</p>
+                    <p>Our team specializes in various forms of video editing, from cinematic wedding films to engaging social media content. We pride ourselves on attention to detail and delivering high-quality results that exceed expectations.</p>
+                    <p>What sets us apart is our commitment to understanding your unique needs and translating them into visually stunning content that tells your story effectively.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h3>500+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>10+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <img src="pictures/team.jpg" alt="Our team at work">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Portfolio</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="100">
+                    <a href="https://via.placeholder.com/800x600" data-lightbox="portfolio" data-title="Wedding Highlights">
+                        <img src="pictures/weeding.jpg" alt="Wedding Video">
+                        <div class="portfolio-overlay">
+                            <h3>Wedding Highlights</h3>
+                            <p>Cinematic Wedding Film</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="200">
+                    <a href="https://via.placeholder.com/800x600" data-lightbox="portfolio" data-title="YouTube Content">
+                        <img src="pictures/travel.jpg" alt="YouTube Video">
+                        <div class="portfolio-overlay">
+                            <h3>YouTube Series</h3>
+                            <p>Travel Vlog Editing</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="300">
+                    <a href="https://via.placeholder.com/800x600" data-lightbox="portfolio" data-title="Social Media Content">
+                        <img src="pictures/camp.jpg" alt="Social Media Video">
+                        <div class="portfolio-overlay">
+                            <h3>Instagram Reels</h3>
+                            <p>Fashion Brand Campaign</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="400">
+                    <a href="https://via.placeholder.com/800x600" data-lightbox="portfolio" data-title="Promotional Video">
+                        <img src="pictures/pexels-ron-lach-8088388.jpg" alt="Promotional Video">
+                        <div class="portfolio-overlay">
+                            <h3>Product Launch</h3>
+                            <p>Brand Marketing</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="500">
+                    <a href="https://via.placeholder.com/800x600" data-lightbox="portfolio" data-title="Event Recap">
+                        <img src="pictures/event.jpg" alt="Event Recap Video">
+                        <div class="portfolio-overlay">
+                            <h3>Event Recap</h3>
+                            <p>Corporate Event Highlights</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Outstanding work! The team delivered beyond our expectations. The final product was exactly what we needed."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="pictures/team2.jpg" alt="Client 1">
+                        <div class="author-info">
+                            <h4>Niraj Kumar</h4>
+                            <p>Marketing Director, TechCorp</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Professional, creative, and timely. They transformed our raw footage into a masterpiece."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="pictures/team1.jpg" alt="Client 2">
+                        <div class="author-info">
+                            <h4>Saurabh Jha</h4>
+                            <p>Content Creator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>contact@videocraftpro.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p>+91 916122359</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-location-dot"></i>
+                        <h3>Location</h3>
+                        <p>Faruknagar , gurgram </p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" required placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="primary-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>VideoCraft Pro</h3>
+                    <p>Transforming visions into reality through professional video editing.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 VideoCraft Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 
